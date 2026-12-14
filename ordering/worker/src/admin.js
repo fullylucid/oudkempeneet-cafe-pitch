@@ -9,6 +9,7 @@
 //
 // Roles: an `owner` may do everything; `staff` may change calendar days and read, nothing else
 // (CAN below — every new screen adds its actions there, and an action missing from it is owner-only).
+// The VAT report (vat.js) is such an action: `vat_report` is in no list, so only an owner sees it.
 //
 // Every write needs (1) a live session cookie, (2) an Origin header equal to this origin and
 // (3) a JSON body — a form on another site can satisfy none of the three. Every write is logged.
@@ -19,6 +20,7 @@ import { sendMail } from './mail.js';
 import { json, CAFE_INBOX } from './orders.js';
 import { amsDate, addDays, validYmd, dayHours, orderingState, hhmm, mins, wdOf, ORDER_FROM_M } from './hours.js';
 import { parseFondue, FONDUE_ITEM } from './fondue.js';
+import { validatePeriod, loadVat, vatCsv } from './vat.js';
 
 const COOKIE = '__Secure-beheer';
 const CAN = { staff: ['hours_days', 'menu_soldout'] };   // staff may mark a dish sold out for today; prices, names and the rest are the owner's
@@ -84,11 +86,19 @@ export async function admin(request, env, p, ctx) {
     await audit(env, me.email, 'logout_all', { sessions: r.meta && r.meta.changes });
     return j({ ok: true }, 200, { 'set-cookie': COOKIE + '=; Path=/beheer; HttpOnly; Secure; SameSite=Lax; Max-Age=0' });
   }
-  if (p === '/beheer/api/me' && m === 'GET') return j({ email: me.email, role: me.role, can: { hours_week: can(me, 'hours_week'), hours_days: can(me, 'hours_days'), menu_edit: can(me, 'menu_edit'), menu_soldout: can(me, 'menu_soldout') }, cafe: env.CAFE_NAME || '', session_until: me.expires_at });
+  if (p === '/beheer/api/me' && m === 'GET') return j({ email: me.email, role: me.role, can: { hours_week: can(me, 'hours_week'), hours_days: can(me, 'hours_days'), menu_edit: can(me, 'menu_edit'), menu_soldout: can(me, 'menu_soldout'), vat_report: can(me, 'vat_report') }, cafe: env.CAFE_NAME || '', session_until: me.expires_at });
   if (p === '/beheer/api/hours' && m === 'GET') return j(await hoursForStaff(env));
   if (p === '/beheer/api/menu' && m === 'GET') return j(await readMenu(env));
   if (p === '/beheer/api/menu/ops' && m === 'POST') return saveMenu(request, env, me);
   if (p === '/beheer/api/log' && m === 'GET') return j({ rows: (await env.DB.prepare('select at,who,action,detail from audit_log order by id desc limit 100').all()).results });
+  if ((p === '/beheer/api/vat' || p === '/beheer/api/vat.csv') && m === 'GET') {   // money figures: the owner's (and so the bookkeeper's), not staff's
+    if (!can(me, 'vat_report')) return j({ error: 'role' }, 403);
+    const v = validatePeriod(url.searchParams.get('from'), url.searchParams.get('to')); if (!v.ok) return j(v, 400);
+    const rep = await loadVat(env, v.from, v.to);
+    if (p === '/beheer/api/vat') return j(rep);
+    await audit(env, me.email, 'vat_export', { from: v.from, to: v.to, orders: rep.orders });   // a file that leaves the back office is logged
+    return new Response(vatCsv(rep), { status: 200, headers: { ...SEC, 'content-type': 'text/csv; charset=utf-8', 'content-disposition': 'attachment; filename="btw-oud-kempen-' + v.from + '-tm-' + v.to + '.csv"' } });
+  }
   if (m !== 'PUT') return notFound();
   const body = await request.json().catch(() => null);
   if (!body || typeof body !== 'object') return j({ error: 'bad_json' }, 400);

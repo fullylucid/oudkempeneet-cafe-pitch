@@ -13,6 +13,7 @@
   <nav id="tabs" aria-label="Beheer">
     <button type="button" data-tab="hours" data-t="t.hours" aria-current="page">Openingstijden</button>
     <button type="button" data-tab="log" data-t="t.log">Logboek</button>
+    <button type="button" data-tab="vat" data-t="t.vat" id="tab-vat" hidden>Btw</button>
     <a href="/beheer/menu" data-t="t.menu">Menukaart</a>
   </nav>
   <div class="who"><span id="me"></span>
@@ -63,6 +64,34 @@
       <p class="hint" data-t="g.hint">Elke wijziging in het beheer: wie, wanneer en wat.</p>
       <table class="log"><tbody id="logrows"></tbody></table>
       <p class="hint logall"><button type="button" id="logout-all" data-t="g.all">Overal uitloggen</button> <span data-t="g.all.hint">Beëindigt elke sessie van uw adres, op elk apparaat. Handig bij een verloren telefoon.</span></p>
+    </div>
+  </section>
+  <section id="p-vat" hidden>
+    <div class="panel">
+      <h2 data-t="v.title">Btw-overzicht</h2>
+      <p class="hint" data-t="v.hint">Voor de boekhouder: alle betaalde online bestellingen en vooruitbetaalde fonduereserveringen, op de dag van betaling.</p>
+      <div class="vquick" id="v-quick">
+        <button type="button" data-p="m0" data-t="v.m0">Deze maand</button>
+        <button type="button" data-p="m1" data-t="v.m1">Vorige maand</button>
+        <button type="button" data-p="q0" data-t="v.q0">Dit kwartaal</button>
+        <button type="button" data-p="q1" data-t="v.q1">Vorig kwartaal</button>
+      </div>
+      <form id="v-form" class="row2">
+        <label><span data-t="d.from">Van</span><input type="date" id="v-from" required></label>
+        <label><span data-t="d.to">Tot en met</span><input type="date" id="v-to" required></label>
+      </form>
+      <p id="v-err" class="err" role="alert" hidden></p>
+      <h3 id="v-period"></h3>
+      <div class="vwrap"><table class="vat" id="v-sum"><thead><tr><th data-t="v.rate">Tarief</th><th data-t="v.gross">Omzet incl. btw</th><th data-t="v.vat">Btw</th><th data-t="v.net">Omzet excl. btw</th></tr></thead><tbody id="v-sumrows"></tbody></table></div>
+      <p id="v-count" class="hint"></p>
+      <p id="v-refund" class="note-warn" hidden></p>
+      <p id="v-check" class="err" role="alert" hidden></p>
+      <p><a class="primary dl" id="v-csv" href="#" data-t="v.csv">Download voor de boekhouder (CSV)</a></p>
+      <p class="hint" data-t="v.csv.hint">Eén regel per bestelling, met het MultiSafepay-transactienummer. Opent in Excel. Bevat geen namen of adressen van gasten.</p>
+    </div>
+    <div class="panel">
+      <h2 data-t="v.orders">Bestellingen in deze periode</h2>
+      <div class="vwrap"><table class="vat" id="v-list"><thead><tr><th data-t="v.date">Datum</th><th data-t="v.ref">Ref.</th><th data-t="v.kind">Soort</th><th data-t="v.g9">9% incl.</th><th data-t="v.g21">21% incl.</th><th data-t="v.vat">Btw</th><th data-t="v.tot">Totaal</th><th data-t="v.rf">Terugbetaald</th></tr></thead><tbody id="v-rows"></tbody></table></div>
     </div>
   </section>
 </main>

@@ -14,6 +14,14 @@
       'r.one': '{n} fondue', 'r.title': 'Betaalde fonduereserveringen', 'r.line': '{t} · {g} personen · {n} · {e} · {r}', 'r.warn': 'Let op: voor deze dag(en) heeft een gast al betaald. Neem contact op met de gast en betaal terug in MultiSafepay voordat u sluit.', 'r.force': 'Toch opslaan', 'r.warn.week': 'Let op: met deze vaste tijden valt een betaalde reservering buiten de openingstijden. Neem contact op met de gast en betaal terug in MultiSafepay voordat u opslaat.', 'r.owner': 'Alleen de eigenaar kan de vaste tijden wijzigen.', 'e.role': 'Daar heeft u geen rechten voor.', 'e.reservations': 'Er zijn betaalde reserveringen op deze dag(en).', 'g.hours_week': 'Vaste tijden gewijzigd', 'g.hours_day': 'Kalender gewijzigd', 'g.hours_day_clear': 'Afwijking weggehaald',
       's.open': 'Online bestellen is nu open tot {l}. Het café sluit om {c}.', 's.today': 'Online bestellen is nu dicht. Vandaag weer vanaf {t}.', 's.tomorrow': 'Online bestellen is nu dicht. Morgen weer vanaf {t}.', 's.later': 'Online bestellen is nu dicht. Weer op {d} vanaf {t}.', 's.never': 'Er staat de komende twee maanden geen open dag in de kalender.',
       'f.saved': 'Opgeslagen. Gasten zien dit binnen een minuut.', 'e.times': 'De openingstijd moet voor de sluitingstijd liggen.', 'e.dates': 'Controleer de datums: de einddatum moet op of na de begindatum liggen.', 'e.past': 'Deze dag is al voorbij.', 'e.range': 'Maximaal drie maanden in één keer.',
+      't.vat': 'Btw', 'v.title': 'Btw-overzicht', 'v.hint': 'Voor de boekhouder: alle betaalde online bestellingen en vooruitbetaalde fonduereserveringen, op de dag van betaling.',
+      'v.m0': 'Deze maand', 'v.m1': 'Vorige maand', 'v.q0': 'Dit kwartaal', 'v.q1': 'Vorig kwartaal', 'v.rate': 'Tarief', 'v.gross': 'Omzet incl. btw', 'v.vat': 'Btw', 'v.net': 'Omzet excl. btw', 'v.total': 'Totaal',
+      'v.count.0': 'Geen betaalde bestellingen in deze periode.', 'v.count.1': '1 betaalde bestelling.', 'v.count.n': '{n} betaalde bestellingen.',
+      'v.refund': 'Terugbetaald op bestellingen uit deze periode: {a} ({n}×). Dit bedrag is NIET van de cijfers hierboven afgetrokken: de datum van een terugbetaling staat in MultiSafepay, niet hier.',
+      'v.check': 'Controleer deze bestelling(en) met de hand, de regels tellen niet op tot het betaalde bedrag: {r}', 'v.csv': 'Download voor de boekhouder (CSV)',
+      'v.csv.hint': 'Eén regel per bestelling, met het MultiSafepay-transactienummer. Opent in Excel. Bevat geen namen of adressen van gasten.', 'v.orders': 'Bestellingen in deze periode',
+      'v.date': 'Datum', 'v.ref': 'Ref.', 'v.kind': 'Soort', 'v.g9': '9% incl.', 'v.g21': '21% incl.', 'v.tot': 'Totaal', 'v.rf': 'Terugbetaald', 'v.k.takeaway': 'Afhaal', 'v.k.fondue': 'Fondue', 'v.k.test': 'Test',
+      'e.period': 'Maximaal een jaar in één keer.', 'g.vat_export': 'Btw-overzicht gedownload',
       'e.all_closed': 'Elke dag staat op gesloten. Gebruik de kalender voor een vakantie.', 'e.mode': 'Kies gesloten, andere tijden of normale tijden.', 'e.net': 'Dat lukte niet. Controleer de verbinding en probeer het opnieuw.', 'other': 'English' },
     en: { 'a.title': 'Back office', 'a.logout': 'Log out', 't.hours': 'Opening hours', 't.log': 'Change log', 't.menu': 'Menu', 'g.menu': 'Menu changed',
       'h.cal': 'Calendar', 'h.cal.hint': 'Tap a day to close the café that day or give it different hours. For a holiday, choose a first and a last date.',
@@ -27,6 +35,14 @@
       'r.one': '{n} fondue', 'r.title': 'Paid fondue reservations', 'r.line': '{t} · {g} guests · {n} · {e} · {r}', 'r.warn': 'Careful: a guest has already paid for a table on these dates. Contact the guest and refund in MultiSafepay before you close.', 'r.force': 'Save anyway', 'r.warn.week': 'Careful: with these usual hours a paid reservation falls outside opening time. Contact the guest and refund in MultiSafepay before you save.', 'r.owner': 'Only the owner can change the usual hours.', 'e.role': 'You do not have the rights for that.', 'e.reservations': 'There are paid reservations on these dates.', 'g.hours_week': 'Usual hours changed', 'g.hours_day': 'Calendar changed', 'g.hours_day_clear': 'Change removed',
       's.open': 'Online ordering is open now until {l}. The café closes at {c}.', 's.today': 'Online ordering is closed now. Today from {t}.', 's.tomorrow': 'Online ordering is closed now. Tomorrow from {t}.', 's.later': 'Online ordering is closed now. Again on {d} from {t}.', 's.never': 'The calendar has no open day in the next two months.',
       'f.saved': 'Saved. Guests see this within a minute.', 'e.times': 'The opening time must be before the closing time.', 'e.dates': 'Check the dates: the last date must be on or after the first.', 'e.past': 'This day has already passed.', 'e.range': 'At most three months at a time.',
+      't.vat': 'VAT', 'v.title': 'VAT report', 'v.hint': 'For the bookkeeper: every paid online order and prepaid fondue reservation, on the day it was paid.',
+      'v.m0': 'This month', 'v.m1': 'Last month', 'v.q0': 'This quarter', 'v.q1': 'Last quarter', 'v.rate': 'Rate', 'v.gross': 'Turnover incl. VAT', 'v.vat': 'VAT', 'v.net': 'Turnover excl. VAT', 'v.total': 'Total',
+      'v.count.0': 'No paid orders in this period.', 'v.count.1': '1 paid order.', 'v.count.n': '{n} paid orders.',
+      'v.refund': 'Refunded on orders from this period: {a} ({n}×). This amount is NOT subtracted from the figures above: the date of a refund is in MultiSafepay, not here.',
+      'v.check': 'Check these orders by hand, their lines do not add up to the amount paid: {r}', 'v.csv': 'Download for the bookkeeper (CSV)',
+      'v.csv.hint': 'One line per order, with the MultiSafepay transaction number. Opens in Excel. Holds no guest names or addresses.', 'v.orders': 'Orders in this period',
+      'v.date': 'Date', 'v.ref': 'Ref.', 'v.kind': 'Kind', 'v.g9': '9% incl.', 'v.g21': '21% incl.', 'v.tot': 'Total', 'v.rf': 'Refunded', 'v.k.takeaway': 'Takeaway', 'v.k.fondue': 'Fondue', 'v.k.test': 'Test',
+      'e.period': 'At most one year at a time.', 'g.vat_export': 'VAT report downloaded',
       'e.all_closed': 'Every day is set to closed. Use the calendar for a holiday.', 'e.mode': 'Choose closed, different hours or usual hours.', 'e.net': 'That did not work. Check the connection and try again.', 'other': 'Nederlands' }
   };
   var lang = 'nl'; try { lang = localStorage.getItem('beheer.lang') || 'nl'; } catch (e) {}
@@ -190,17 +206,59 @@
       });
     }).catch(function () {});
   }
+  // ---- VAT report (owner only; the server refuses anyone else)
+  var V = null, vp = '';
+  function money(c) { return new Intl.NumberFormat(loc(), { style: 'currency', currency: 'EUR' }).format(c / 100); }
+  function period(k) {   // month or quarter, this one or the one before, on the Amsterdam calendar
+    var y = +H.today.slice(0, 4), m = +H.today.slice(5, 7) - 1, len = k.charAt(0) === 'q' ? 3 : 1, start = len === 3 ? m - m % 3 : m;
+    if (k.charAt(1) === '1') start -= len;
+    var a = new Date(Date.UTC(y, start, 1, 12)), b = new Date(Date.UTC(y, start + len, 0, 12));
+    return { from: ymdOf(a), to: ymdOf(b) };
+  }
+  function paintVat() {
+    document.querySelectorAll('#v-quick button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-p') === vp ? 'true' : 'false'); });
+    if (!V) return;
+    $('v-period').textContent = longDate(V.from) + ' ' + V.from.slice(0, 4) + ' – ' + longDate(V.to) + ' ' + V.to.slice(0, 4);
+    var sb = $('v-sumrows'); sb.textContent = '';
+    V.rates.concat([{ sum: true, gross: V.total.gross, vat: V.total.vat, net: V.total.net }]).forEach(function (r) {
+      var tr = el('tr', r.sum ? 'sum' : ''); tr.appendChild(el('td', null, r.sum ? t('v.total') : r.rate + '%'));
+      tr.appendChild(el('td', null, money(r.gross))); tr.appendChild(el('td', null, money(r.vat))); tr.appendChild(el('td', null, money(r.net))); sb.appendChild(tr);
+    });
+    $('v-count').textContent = V.orders === 0 ? t('v.count.0') : V.orders === 1 ? t('v.count.1') : t('v.count.n', { n: V.orders });
+    $('v-refund').hidden = !V.refunds.cents; $('v-refund').textContent = t('v.refund', { a: money(V.refunds.cents), n: V.refunds.orders });
+    $('v-check').hidden = !V.check.length; $('v-check').textContent = t('v.check', { r: V.check.join(', ') });
+    $('v-csv').href = '/beheer/api/vat.csv?from=' + V.from + '&to=' + V.to;
+    var tb = $('v-rows'); tb.textContent = '';
+    if (!V.rows.length) { var tr0 = el('tr'), td0 = el('td', 'none', t('v.count.0')); td0.colSpan = 8; tr0.appendChild(td0); tb.appendChild(tr0); }
+    V.rows.forEach(function (r) {
+      var tr = el('tr');
+      [shortDate(r.date) + ' ' + r.time, r.ref, t('v.k.' + r.kind), money(r.gross9), money(r.gross21), money(r.vat9 + r.vat21), money(r.total), r.refund ? money(r.refund) : ''].forEach(function (x) { tr.appendChild(el('td', null, x)); });
+      tb.appendChild(tr);
+    });
+  }
+  function loadVat() {
+    var f = $('v-from').value, to = $('v-to').value, err = $('v-err'); err.hidden = true; if (!f || !to) return;
+    api('GET', '/beheer/api/vat?from=' + f + '&to=' + to).then(function (r) {
+      if (!r.ok) { err.textContent = t('e.' + (r.j.error || 'net')); err.hidden = false; return; }
+      V = r.j; paintVat();
+    }).catch(function () { err.textContent = t('e.net'); err.hidden = false; });
+  }
+  function setPeriod(k) { var p = period(k); vp = k; $('v-from').value = p.from; $('v-to').value = p.to; loadVat(); }
+  $('v-quick').addEventListener('click', function (ev) { var b = ev.target.closest('button[data-p]'); if (b) setPeriod(b.getAttribute('data-p')); });
+  ['v-from', 'v-to'].forEach(function (id) { $(id).addEventListener('change', function () { vp = ''; paintVat(); loadVat(); }); });
+  $('v-form').addEventListener('submit', function (ev) { ev.preventDefault(); loadVat(); });
+
   document.querySelectorAll('#tabs button').forEach(function (b) {
     b.addEventListener('click', function () {
       var tab = b.getAttribute('data-tab');
       document.querySelectorAll('#tabs button').forEach(function (x) { if (x === b) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); });
-      $('p-hours').hidden = tab !== 'hours'; $('p-log').hidden = tab !== 'log'; if (tab === 'log') loadLog();
+      $('p-hours').hidden = tab !== 'hours'; $('p-log').hidden = tab !== 'log'; $('p-vat').hidden = tab !== 'vat'; if (tab === 'log') loadLog(); if (tab === 'vat' && !V) setPeriod('m0');
     });
   });
-  $('langbtn').addEventListener('click', function () { lang = lang === 'nl' ? 'en' : 'nl'; try { localStorage.setItem('beheer.lang', lang); } catch (e) {} paintAll(); if (!$('p-log').hidden) loadLog(); });
+  $('langbtn').addEventListener('click', function () { lang = lang === 'nl' ? 'en' : 'nl'; try { localStorage.setItem('beheer.lang', lang); } catch (e) {} paintAll(); paintVat(); if (!$('p-log').hidden) loadLog(); });
   $('logout-all').addEventListener('click', function () { api('POST', '/beheer/logout-all', {}).then(function () { location.replace('/beheer'); }).catch(function () {}); });
   $('logout').addEventListener('click', function () { api('POST', '/beheer/logout', {}).then(function () { location.replace('/beheer'); }).catch(function () {}); });
 
   paintText();
-  api('GET', '/beheer/api/me').then(function (r) { ME = r.j; $('me').textContent = r.j.email; return api('GET', '/beheer/api/hours'); }).then(function (r) { take(r.j); }).catch(function () { flash('e.net'); });
+  api('GET', '/beheer/api/me').then(function (r) { ME = r.j; $('me').textContent = r.j.email; $('tab-vat').hidden = !r.j.can.vat_report; return api('GET', '/beheer/api/hours'); }).then(function (r) { take(r.j); }).catch(function () { flash('e.net'); });
 })();
