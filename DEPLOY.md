@@ -267,6 +267,12 @@ fails if `menu.js` is not the template's script.
 - From the first save in the manager, D1 and `data/menu.json` differ. D1 is the truth; a rebuild of
   the ordering page from `data/menu.json` only changes the first paint.
 
+**VAT report (`/beheer`, tab Btw, owner only).** `vat.js`: every `paid` order on the Amsterdam day
+of `paid_at`, turnover per rate from the order's own lines, VAT as stored on the order.
+`GET /beheer/api/vat?from=&to=` (JSON) and `/beheer/api/vat.csv` (semicolons, decimal commas; the
+download is logged as `vat_export`). Refunds are listed, never subtracted: only their total is known,
+not their date or rate. No migration. Tests: `node tests/vat.test.js`.
+
 **Deploy order — migration first.** 0003 only adds tables; the old Worker ignores them, the new
 Worker needs them for /beheer (ordering itself falls back and keeps working either way).
 
