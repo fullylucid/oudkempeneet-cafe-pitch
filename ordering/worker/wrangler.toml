@@ -1,5 +1,5 @@
 # The ordering Worker: bestellen.oudkempeneetcafe.nl — page + API on one origin (ruling Q5 = b).
-# Deploys with DAVE_CF_TOKEN / DAVE_CF_ACCOUNT from ordering/worker/ (see DEPLOY.md, "Ordering Worker").
+# Deploys with DAVE_CF_TOKEN / DAVE_CF_ACCOUNT from ordering/worker/ (see the studio deploy notes, "Ordering Worker").
 # This file sits OUTSIDE the asset directory on purpose: wrangler publishes everything under
 # [assets].directory, and a config file on a public origin is a map for an attacker.
 name = "oudkempen-bestellen"
@@ -9,7 +9,7 @@ workers_dev = true
 routes = [{ pattern = "bestellen.oudkempeneetcafe.nl", custom_domain = true }]   # step 6: opened 2026-11-21 on Schyler's go
 
 # No custom domain here yet. bestellen.oudkempeneetcafe.nl is attached on Schyler's go
-# (DEPLOY.md, "Opening to customers"); until then the Worker answers on workers.dev only.
+# (the studio deploy notes, "Opening to customers"); until then the Worker answers on workers.dev only.
 
 [assets]
 directory = "../site"
