@@ -126,3 +126,11 @@ details{margin:0 0 .9em} summary{cursor:pointer;color:var(--accent);padding:.4em
 .vat td.none{text-align:left;color:var(--soft)}
 .note-warn{background:var(--diff-bg,#fff4d6);border-radius:10px;padding:.8em 1em}
 a.dl{background:var(--accent);color:var(--accent-ink);font-weight:600;display:inline-flex;align-items:center;min-height:44px;padding:.55em 1.1em;border-radius:999px;text-decoration:none}
+/* kitchen screens */
+.ksteps{margin:0 0 12px;padding-left:1.3em} .ksteps li{margin:4px 0}
+.kurl{font-weight:600;font-size:1.1rem;color:var(--accent);overflow-wrap:anywhere}
+.kform{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin-top:14px} .kform label{flex:1 1 220px}
+.kcode{margin-top:16px;padding:16px;border:2px solid var(--accent);border-radius:var(--r);text-align:center}
+.kcodeval{margin:6px 0 0;font:700 2.2rem/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;overflow-wrap:anywhere}
+.klist{list-style:none;margin:0 0 12px;padding:0} .klist li{display:flex;gap:6px 14px;align-items:center;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--line)}
+.klist .kmeta{color:var(--soft);font-size:.95rem;flex:1 1 240px} .klist .none{color:var(--soft)}

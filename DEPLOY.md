@@ -297,3 +297,24 @@ Worker needs them for /beheer (ordering itself falls back and keeps working eith
 
 `wrangler dev` writes each mail to `.wrangler/tmp/email/…eml` (the login link is in it) and
 rewrites the request host to the route's hostname, so swap the host in the link for `localhost`.
+
+## Kitchen screen (/keuken) — a paired tablet, not a staff login
+
+`ordering/worker/src/kitchen.js`, page in `ordering/site/keuken/`. Today's paid takeaway orders
+(soonest pickup first) and the fondue tables reserved for today; the only write is an order's
+`kitchen_state` (`done` / back to `new`). Polls every 15 s, rings on a new order after the first tap.
+
+- **Migration 0005 first, then the Worker** (the new routes read `kitchen_devices`):
+  `npx -y wrangler@4 d1 migrations apply oudkempen-bestellen --remote`, then deploy as above.
+  0005 only creates a table; nothing existing changes, and the old Worker ignores it.
+- **Pairing.** An owner opens /beheer → Keuken → "Koppelcode maken" (action `kitchen_devices`,
+  owner only). The 8-character code works once, for 15 minutes; typed into /keuken it becomes the
+  cookie `__Secure-keuken` (Path=/keuken, 180 days). That cookie is not a staff session and opens
+  nothing under /beheer. Only SHA-256 values are stored. "Intrekken" ends a tablet at its next poll.
+- **On the iPad:** open `bestellen.oudkempeneetcafe.nl/keuken` in Safari → Share → Add to Home
+  Screen → open the new icon → type the code. Pair INSIDE the home-screen app: its cookie jar is
+  not reliably Safari's.
+- Before a deploy that touches it: `node tests/kitchen.test.js`, then against `wrangler dev --local`
+  pair a device and check `/keuken/api/orders` is 401 without the cookie and with a staff cookie.
+- The screen shows the guest's name and phone number (to call about an order), never the e-mail
+  address. It does not accept or refuse orders and tells the guest nothing: that is a later stage.
