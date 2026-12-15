@@ -1,6 +1,6 @@
 // node tests/worker.test.js — the ordering Worker's pure parts, run from the repo root under Node 22
 // (WebCrypto is global). What needs a Worker runtime (D1, the email binding) is proven on the
-// deployed test Worker instead (DEPLOY.md, "Ordering Worker").
+// deployed test Worker instead (the studio deploy notes, "Ordering Worker").
 let n = 0; const fails = [];
 const ok = (c, m) => { n++; if (!c) fails.push(m); };
 (async () => {

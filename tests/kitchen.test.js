@@ -1,6 +1,6 @@
 // node tests/kitchen.test.js — the kitchen screen's pure parts (/keuken): what lands on the board
 // for a day, the pairing code, and who the routes let in (against a stub D1 — the SQL itself is
-// run against `wrangler dev --local` before a deploy, DEPLOY.md "Kitchen screen").
+// run against `wrangler dev --local` before a deploy, the studio deploy notes, "Kitchen screen").
 let n = 0; const fails = [];
 const ok = (c, m) => { n++; if (!c) fails.push(m); };
 (async () => {

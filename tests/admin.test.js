@@ -1,7 +1,7 @@
 // node tests/admin.test.js — the back office's pure parts (/beheer, stage 1): the opening-hours
 // engine with the café's own schedule, what the hours forms accept, and the login's building blocks.
 // What needs a Worker runtime (D1, cookies, the mail binding) is run against `wrangler dev --local`
-// before a deploy (DEPLOY.md, "Back office").
+// before a deploy (the studio deploy notes, "Back office").
 const fs = require('fs');
 let n = 0; const fails = [];
 const ok = (c, m) => { n++; if (!c) fails.push(m); };

@@ -1,6 +1,6 @@
 // node tests/menu.test.js — the menu manager's server side (ordering/worker/src/menu.js), pure parts:
 // what an operation may do, what it may never do, who may do it, and what a customer's page is told.
-// The batch itself (D1) is run on `wrangler dev --local` before a deploy (DEPLOY.md, "Back office").
+// The batch itself (D1) is run on `wrangler dev --local` before a deploy (the studio deploy notes, "Back office").
 const fs = require('fs');
 let n = 0; const fails = [];
 const ok = (c, m) => { n++; if (!c) fails.push(m); };
