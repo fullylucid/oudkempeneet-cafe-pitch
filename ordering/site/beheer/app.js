@@ -14,6 +14,11 @@
       'r.one': '{n} fondue', 'r.title': 'Betaalde fonduereserveringen', 'r.line': '{t} · {g} personen · {n} · {e} · {r}', 'r.warn': 'Let op: voor deze dag(en) heeft een gast al betaald. Neem contact op met de gast en betaal terug in MultiSafepay voordat u sluit.', 'r.force': 'Toch opslaan', 'r.warn.week': 'Let op: met deze vaste tijden valt een betaalde reservering buiten de openingstijden. Neem contact op met de gast en betaal terug in MultiSafepay voordat u opslaat.', 'r.owner': 'Alleen de eigenaar kan de vaste tijden wijzigen.', 'e.role': 'Daar heeft u geen rechten voor.', 'e.reservations': 'Er zijn betaalde reserveringen op deze dag(en).', 'g.hours_week': 'Vaste tijden gewijzigd', 'g.hours_day': 'Kalender gewijzigd', 'g.hours_day_clear': 'Afwijking weggehaald',
       's.open': 'Online bestellen is nu open tot {l}. Het café sluit om {c}.', 's.today': 'Online bestellen is nu dicht. Vandaag weer vanaf {t}.', 's.tomorrow': 'Online bestellen is nu dicht. Morgen weer vanaf {t}.', 's.later': 'Online bestellen is nu dicht. Weer op {d} vanaf {t}.', 's.never': 'Er staat de komende twee maanden geen open dag in de kalender.',
       'f.saved': 'Opgeslagen. Gasten zien dit binnen een minuut.', 'e.times': 'De openingstijd moet voor de sluitingstijd liggen.', 'e.dates': 'Controleer de datums: de einddatum moet op of na de begindatum liggen.', 'e.past': 'Deze dag is al voorbij.', 'e.range': 'Maximaal drie maanden in één keer.',
+      't.kitchen': 'Keuken', 'k.title': 'Keukenscherm', 'k.hint': 'Een tablet in de keuken die de betaalde bestellingen van vandaag laat zien, met een bel bij elke nieuwe. Het scherm kan bestellingen op "klaar" zetten en verder niets: geen prijzen, geen openingstijden, geen btw.',
+      'k.s1': 'Open op de tablet in Safari het adres hieronder.', 'k.s2': 'Tik op Deel en kies "Zet op beginscherm". Open daarna het nieuwe icoon "Keuken".', 'k.s3': 'Maak hier een koppelcode en typ die op de tablet in.',
+      'k.label': 'Naam van het scherm', 'k.make': 'Koppelcode maken', 'k.code.hint': 'Typ deze code op de tablet in. Hij werkt 15 minuten en één keer.', 'k.devices': 'Gekoppelde schermen', 'k.revoke.hint': 'Is een tablet weg of vervangen? Trek hem in: het scherm vraagt dan meteen om een nieuwe code.',
+      'k.none': 'Nog geen scherm gekoppeld.', 'k.wait': 'wacht op de code, tot {t}', 'k.on': 'gekoppeld {d} · laatst gezien {s} · werkt tot {u}', 'k.revoke': 'Intrekken', 'k.revoke.sure': 'Nog een keer tikken om in te trekken', 'k.never': 'nog niet',
+      'e.kitchen_full': 'Er zijn al tien schermen gekoppeld. Trek er eerst een in.', 'g.kitchen_code': 'Koppelcode voor keukenscherm gemaakt', 'g.kitchen_paired': 'Keukenscherm gekoppeld', 'g.kitchen_revoke': 'Keukenscherm ingetrokken',
       't.vat': 'Btw', 'v.title': 'Btw-overzicht', 'v.hint': 'Voor de boekhouder: alle betaalde online bestellingen en vooruitbetaalde fonduereserveringen, op de dag van betaling.',
       'v.m0': 'Deze maand', 'v.m1': 'Vorige maand', 'v.q0': 'Dit kwartaal', 'v.q1': 'Vorig kwartaal', 'v.rate': 'Tarief', 'v.gross': 'Omzet incl. btw', 'v.vat': 'Btw', 'v.net': 'Omzet excl. btw', 'v.total': 'Totaal',
       'v.count.0': 'Geen betaalde bestellingen in deze periode.', 'v.count.1': '1 betaalde bestelling.', 'v.count.n': '{n} betaalde bestellingen.',
@@ -35,6 +40,11 @@
       'r.one': '{n} fondue', 'r.title': 'Paid fondue reservations', 'r.line': '{t} · {g} guests · {n} · {e} · {r}', 'r.warn': 'Careful: a guest has already paid for a table on these dates. Contact the guest and refund in MultiSafepay before you close.', 'r.force': 'Save anyway', 'r.warn.week': 'Careful: with these usual hours a paid reservation falls outside opening time. Contact the guest and refund in MultiSafepay before you save.', 'r.owner': 'Only the owner can change the usual hours.', 'e.role': 'You do not have the rights for that.', 'e.reservations': 'There are paid reservations on these dates.', 'g.hours_week': 'Usual hours changed', 'g.hours_day': 'Calendar changed', 'g.hours_day_clear': 'Change removed',
       's.open': 'Online ordering is open now until {l}. The café closes at {c}.', 's.today': 'Online ordering is closed now. Today from {t}.', 's.tomorrow': 'Online ordering is closed now. Tomorrow from {t}.', 's.later': 'Online ordering is closed now. Again on {d} from {t}.', 's.never': 'The calendar has no open day in the next two months.',
       'f.saved': 'Saved. Guests see this within a minute.', 'e.times': 'The opening time must be before the closing time.', 'e.dates': 'Check the dates: the last date must be on or after the first.', 'e.past': 'This day has already passed.', 'e.range': 'At most three months at a time.',
+      't.kitchen': 'Kitchen', 'k.title': 'Kitchen screen', 'k.hint': 'A tablet in the kitchen that shows today\'s paid orders and rings at every new one. The screen can mark orders "done" and nothing else: no prices, no opening hours, no VAT.',
+      'k.s1': 'On the tablet, open the address below in Safari.', 'k.s2': 'Tap Share and choose "Add to Home Screen". Then open the new "Keuken" icon.', 'k.s3': 'Make a pairing code here and type it in on the tablet.',
+      'k.label': 'Name of the screen', 'k.make': 'Make a pairing code', 'k.code.hint': 'Type this code in on the tablet. It works once, for 15 minutes.', 'k.devices': 'Paired screens', 'k.revoke.hint': 'Tablet lost or replaced? Revoke it: the screen then asks for a new code at once.',
+      'k.none': 'No screen paired yet.', 'k.wait': 'waiting for the code, until {t}', 'k.on': 'paired {d} · last seen {s} · works until {u}', 'k.revoke': 'Revoke', 'k.revoke.sure': 'Tap again to revoke', 'k.never': 'not yet',
+      'e.kitchen_full': 'Ten screens are already paired. Revoke one first.', 'g.kitchen_code': 'Pairing code for a kitchen screen made', 'g.kitchen_paired': 'Kitchen screen paired', 'g.kitchen_revoke': 'Kitchen screen revoked',
       't.vat': 'VAT', 'v.title': 'VAT report', 'v.hint': 'For the bookkeeper: every paid online order and prepaid fondue reservation, on the day it was paid.',
       'v.m0': 'This month', 'v.m1': 'Last month', 'v.q0': 'This quarter', 'v.q1': 'Last quarter', 'v.rate': 'Rate', 'v.gross': 'Turnover incl. VAT', 'v.vat': 'VAT', 'v.net': 'Turnover excl. VAT', 'v.total': 'Total',
       'v.count.0': 'No paid orders in this period.', 'v.count.1': '1 paid order.', 'v.count.n': '{n} paid orders.',
@@ -248,17 +258,44 @@
   ['v-from', 'v-to'].forEach(function (id) { $(id).addEventListener('change', function () { vp = ''; paintVat(); loadVat(); }); });
   $('v-form').addEventListener('submit', function (ev) { ev.preventDefault(); loadVat(); });
 
+  // ---- kitchen screens (owner only): make a pairing code, see and revoke the paired tablets
+  var K = null;
+  function dt(iso, withTime) { return iso ? new Intl.DateTimeFormat(loc(), withTime ? { timeZone: 'Europe/Amsterdam', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' } : { timeZone: 'Europe/Amsterdam', day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(iso)) : t('k.never'); }
+  function paintKitchen() {
+    $('k-url').textContent = location.host + '/keuken';
+    var ul = $('k-list'); ul.textContent = ''; if (!K) return;
+    if (!K.length) { ul.appendChild(el('li', 'none', t('k.none'))); return; }
+    K.forEach(function (d) {
+      var li = el('li'), b = el('button', 'quiet', t('k.revoke')), armed = 0; b.type = 'button';
+      li.appendChild(el('strong', null, d.label));
+      li.appendChild(el('span', 'kmeta', d.paired ? t('k.on', { d: dt(d.paired_at), s: dt(d.last_seen_at, true), u: dt(d.until) }) : t('k.wait', { t: new Intl.DateTimeFormat(loc(), { timeZone: 'Europe/Amsterdam', hour: '2-digit', minute: '2-digit' }).format(new Date(d.until)) })));
+      b.addEventListener('click', function () {
+        if (Date.now() - armed > 5000) { armed = Date.now(); b.textContent = t('k.revoke.sure'); return; }
+        api('POST', '/beheer/api/kitchen/revoke', { id: d.id }).then(loadKitchen).catch(function () {});
+      });
+      li.appendChild(b); ul.appendChild(li);
+    });
+  }
+  function loadKitchen() { return api('GET', '/beheer/api/kitchen/devices').then(function (r) { if (r.ok) { K = r.j.devices; paintKitchen(); } }).catch(function () {}); }
+  $('k-form').addEventListener('submit', function (ev) {
+    ev.preventDefault(); var err = $('k-err'); err.hidden = true;
+    api('POST', '/beheer/api/kitchen/pair', { label: $('k-label').value }).then(function (r) {
+      if (!r.ok) { err.textContent = t('e.' + (r.j.error || 'net')); err.hidden = false; return; }
+      $('k-code').textContent = r.j.code; $('k-codebox').hidden = false; loadKitchen();
+    }).catch(function () { err.textContent = t('e.net'); err.hidden = false; });
+  });
+
   document.querySelectorAll('#tabs button').forEach(function (b) {
     b.addEventListener('click', function () {
       var tab = b.getAttribute('data-tab');
       document.querySelectorAll('#tabs button').forEach(function (x) { if (x === b) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); });
-      $('p-hours').hidden = tab !== 'hours'; $('p-log').hidden = tab !== 'log'; $('p-vat').hidden = tab !== 'vat'; if (tab === 'log') loadLog(); if (tab === 'vat' && !V) setPeriod('m0');
+      $('p-hours').hidden = tab !== 'hours'; $('p-log').hidden = tab !== 'log'; $('p-vat').hidden = tab !== 'vat'; $('p-kitchen').hidden = tab !== 'kitchen'; if (tab === 'kitchen') { $('k-codebox').hidden = true; loadKitchen(); } if (tab === 'log') loadLog(); if (tab === 'vat' && !V) setPeriod('m0');
     });
   });
-  $('langbtn').addEventListener('click', function () { lang = lang === 'nl' ? 'en' : 'nl'; try { localStorage.setItem('beheer.lang', lang); } catch (e) {} paintAll(); paintVat(); if (!$('p-log').hidden) loadLog(); });
+  $('langbtn').addEventListener('click', function () { lang = lang === 'nl' ? 'en' : 'nl'; try { localStorage.setItem('beheer.lang', lang); } catch (e) {} paintAll(); paintVat(); paintKitchen(); if (!$('p-log').hidden) loadLog(); });
   $('logout-all').addEventListener('click', function () { api('POST', '/beheer/logout-all', {}).then(function () { location.replace('/beheer'); }).catch(function () {}); });
   $('logout').addEventListener('click', function () { api('POST', '/beheer/logout', {}).then(function () { location.replace('/beheer'); }).catch(function () {}); });
 
   paintText();
-  api('GET', '/beheer/api/me').then(function (r) { ME = r.j; $('me').textContent = r.j.email; $('tab-vat').hidden = !r.j.can.vat_report; return api('GET', '/beheer/api/hours'); }).then(function (r) { take(r.j); }).catch(function () { flash('e.net'); });
+  api('GET', '/beheer/api/me').then(function (r) { ME = r.j; $('me').textContent = r.j.email; $('tab-vat').hidden = !r.j.can.vat_report; $('tab-kitchen').hidden = !r.j.can.kitchen_devices; paintKitchen(); return api('GET', '/beheer/api/hours'); }).then(function (r) { take(r.j); }).catch(function () { flash('e.net'); });
 })();

@@ -10,6 +10,7 @@
 // Roles: an `owner` may do everything; `staff` may change calendar days and read, nothing else
 // (CAN below — every new screen adds its actions there, and an action missing from it is owner-only).
 // The VAT report (vat.js) is such an action: `vat_report` is in no list, so only an owner sees it.
+// Pairing a kitchen tablet (kitchen.js, `kitchen_devices`) is another; its routes are answered there.
 //
 // Every write needs (1) a live session cookie, (2) an Origin header equal to this origin and
 // (3) a JSON body — a form on another site can satisfy none of the three. Every write is logged.
@@ -51,7 +52,7 @@ async function asset(request, env, path) {
   return new Response(r.body, { status: 200, headers: h });
 }
 const auditStmt = (env, who, action, detail) => env.DB.prepare('insert into audit_log(at,who,action,detail) values(?,?,?,?)').bind(nowIso(), who, action, detail ? JSON.stringify(detail).slice(0, 2000) : null);
-async function audit(env, who, action, detail) { await auditStmt(env, who, action, detail).run(); }
+export async function audit(env, who, action, detail) { await auditStmt(env, who, action, detail).run(); }
 export async function session(request, env) {
   const id = readCookie(request); if (!id) return null;
   const h = await sha256(id), now = nowIso();
@@ -86,7 +87,7 @@ export async function admin(request, env, p, ctx) {
     await audit(env, me.email, 'logout_all', { sessions: r.meta && r.meta.changes });
     return j({ ok: true }, 200, { 'set-cookie': COOKIE + '=; Path=/beheer; HttpOnly; Secure; SameSite=Lax; Max-Age=0' });
   }
-  if (p === '/beheer/api/me' && m === 'GET') return j({ email: me.email, role: me.role, can: { hours_week: can(me, 'hours_week'), hours_days: can(me, 'hours_days'), menu_edit: can(me, 'menu_edit'), menu_soldout: can(me, 'menu_soldout'), vat_report: can(me, 'vat_report') }, cafe: env.CAFE_NAME || '', session_until: me.expires_at });
+  if (p === '/beheer/api/me' && m === 'GET') return j({ email: me.email, role: me.role, can: { hours_week: can(me, 'hours_week'), hours_days: can(me, 'hours_days'), menu_edit: can(me, 'menu_edit'), menu_soldout: can(me, 'menu_soldout'), vat_report: can(me, 'vat_report'), kitchen_devices: can(me, 'kitchen_devices') }, cafe: env.CAFE_NAME || '', session_until: me.expires_at });
   if (p === '/beheer/api/hours' && m === 'GET') return j(await hoursForStaff(env));
   if (p === '/beheer/api/menu' && m === 'GET') return j(await readMenu(env));
   if (p === '/beheer/api/menu/ops' && m === 'POST') return saveMenu(request, env, me);

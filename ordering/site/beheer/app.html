@@ -14,6 +14,7 @@
     <button type="button" data-tab="hours" data-t="t.hours" aria-current="page">Openingstijden</button>
     <button type="button" data-tab="log" data-t="t.log">Logboek</button>
     <button type="button" data-tab="vat" data-t="t.vat" id="tab-vat" hidden>Btw</button>
+    <button type="button" data-tab="kitchen" data-t="t.kitchen" id="tab-kitchen" hidden>Keuken</button>
     <a href="/beheer/menu" data-t="t.menu">Menukaart</a>
   </nav>
   <div class="who"><span id="me"></span>
@@ -92,6 +93,32 @@
     <div class="panel">
       <h2 data-t="v.orders">Bestellingen in deze periode</h2>
       <div class="vwrap"><table class="vat" id="v-list"><thead><tr><th data-t="v.date">Datum</th><th data-t="v.ref">Ref.</th><th data-t="v.kind">Soort</th><th data-t="v.g9">9% incl.</th><th data-t="v.g21">21% incl.</th><th data-t="v.vat">Btw</th><th data-t="v.tot">Totaal</th><th data-t="v.rf">Terugbetaald</th></tr></thead><tbody id="v-rows"></tbody></table></div>
+    </div>
+  </section>
+  <section id="p-kitchen" hidden>
+    <div class="panel">
+      <h2 data-t="k.title">Keukenscherm</h2>
+      <p class="hint" data-t="k.hint">Een tablet in de keuken die de betaalde bestellingen van vandaag laat zien, met een bel bij elke nieuwe. Het scherm kan bestellingen op "klaar" zetten en verder niets: geen prijzen, geen openingstijden, geen btw.</p>
+      <ol class="ksteps">
+        <li data-t="k.s1">Open op de tablet in Safari het adres hieronder.</li>
+        <li data-t="k.s2">Tik op Deel en kies "Zet op beginscherm". Open daarna het nieuwe icoon "Keuken".</li>
+        <li data-t="k.s3">Maak hier een koppelcode en typ die op de tablet in.</li>
+      </ol>
+      <p><a id="k-url" class="kurl" href="/keuken" target="_blank" rel="noopener"></a></p>
+      <form id="k-form" class="kform">
+        <label><span data-t="k.label">Naam van het scherm</span><input type="text" id="k-label" maxlength="40" placeholder="iPad keuken"></label>
+        <button type="submit" class="primary" id="k-make" data-t="k.make">Koppelcode maken</button>
+      </form>
+      <div id="k-codebox" class="kcode" hidden>
+        <p class="hint" data-t="k.code.hint">Typ deze code op de tablet in. Hij werkt 15 minuten en één keer.</p>
+        <p id="k-code" class="kcodeval"></p>
+      </div>
+      <p id="k-err" class="err" role="alert" hidden></p>
+    </div>
+    <div class="panel">
+      <h2 data-t="k.devices">Gekoppelde schermen</h2>
+      <ul id="k-list" class="klist"></ul>
+      <p class="hint" data-t="k.revoke.hint">Is een tablet weg of vervangen? Trek hem in: het scherm vraagt dan meteen om een nieuwe code.</p>
     </div>
   </section>
 </main>
